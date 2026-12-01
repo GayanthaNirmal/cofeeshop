@@ -1,0 +1,171 @@
+/* Work Page - CSS block 4
+   Extracted from the original page source.
+   Edit carefully to keep the original website design unchanged. */
+
+.has-visited .swiper-slide {
+    transition-delay: 0s;
+}
+
+.popup-container, .blocked-block, .preloader, .fade-block {display: block}
+.preloader-text.loading .char{margin-left:-0.02em}
+.name-medium .line-wrapper .line .word .char.has--style-italic{padding-left:.5vw}
+.name-medium .line-wrapper .line .word{margin-left:-0.5vw}
+.name-medium .line-wrapper {padding-left: 0.5vw}
+.name-xlarge .line-wrapper {margin-top: -0.1vw; padding-top: 0.1vw}
+.popup-content p em {font-style: normal}
+
+.swiper-slide
+{transition: opacity 0s 1.35s}
+
+.preview-video-poster 
+{transition: opacity 0s .1s;}
+
+.footer, .background-decor, .preview-block * 
+{transition: opacity .4s ease-out}
+
+.video-hover-inner
+{transition: transform .3s ease-out, opacity .2s ease-out}
+
+.char-block 
+{transition: transform .6s cubic-bezier(0.75,0,0,1)}
+
+.hover-trigger, .list-video-wrapper, .preview-video
+{transition: transform .6s cubic-bezier(0.75,0,0.25,1)}
+
+.filter-item .count-small
+{transition: transform .6s cubic-bezier(0.75,0,0.25,1), left .6s cubic-bezier(0.75,0,0.25,1)}
+
+.project-item .description-block .text-mono
+{transition: transform .6s cubic-bezier(0.75,0,0.25,1)}
+
+.video-player-wrap, .player-mask
+{transition: all .8s cubic-bezier(0.75,0,0,1)}
+  
+.player-video-wrap, .swiper-decor-wrapper, .swiper-center 
+{transition: all .6s cubic-bezier(0.75, 0, 0.25, 1)}
+
+.player-video-block.is--from-list,
+.player-video-block.is--from-list .player-video 
+{transition: none !important}
+
+.swiper-slide {opacity:0!important; pointer-events:none!important}
+.swiper-slide-prev, 
+.swiper-slide-next, 
+.swiper-slide-active {opacity:1!important}
+.swiper-slide.is--filtered-out,
+.swiper-slide.is--filtered-out .preview-block { z-index: 50 !important }
+
+.swiper-slide-active .preview-block,
+.is--active-logical .preview-block { z-index: 200 !important }
+.swiper-slide.is--animating-out,
+.swiper-slide.is--animating-out .preview-block { z-index: 150 !important }
+.swiper-slide-prev .preview-block,
+.is--prev-logical .preview-block { z-index: 100 }
+.swiper-slide-next .preview-block,
+.is--next-logical .preview-block { z-index: 300 }
+
+.project-list {
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+}
+
+.player-mask.is--full {clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%) !important}
+
+.player-mask.is--full .video-hover-wrapper, 
+.player-mask.is--full .video-spacer {opacity: 0;pointer-events: none !important}
+.player-mask .player-navigation {opacity: 0;transition: opacity .4s ease}
+.player-mask.is--full .player-navigation {opacity: 1}
+.player-mask.is--full .player-video-wrap {scale: 1}
+.video-fixed-container .list-video.is--top {opacity:1 !important}
+  
+@keyframes playerOpen {
+    0% {
+        top: var(--start-top);
+        left: var(--start-left);
+        width: var(--start-width);
+        height: var(--start-height);
+        filter: brightness(60%);
+    }
+    100% {
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100svh;
+        filter: brightness(100%);
+    }
+}
+
+.player-mask.is--from-list {
+    position: fixed !important;
+    z-index: 11000;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%) !important;
+    transition: none;
+    animation: playerOpen 1.25s cubic-bezier(0.75, 0, 0, 1) forwards;
+}
+
+@keyframes playerClose {
+    0% {
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100svh;
+        filter: brightness(100%);
+    }
+    100% {
+        top: var(--start-top);
+        left: var(--start-left);
+        width: var(--start-width);
+        height: var(--start-height);
+        filter: brightness(60%);
+    }
+}
+
+	.player-mask.is--from-list.is--closing {animation: playerClose 1.25s cubic-bezier(0.75, 0, 0, 1) forwards}
+
+	.player-video-poster {left: 0vw; right: 0vw; transform: translateX(0vw); transition: all 1.25s cubic-bezier(0.75, 0, 0, 1)}
+	.player-video-poster.is--preview-right, .player-video-poster.is--preview-left {
+    pointer-events: none;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%) !important;
+    width: 34vw !important;
+    height: 19vw !important}
+  .player-video-poster.is--preview-left {right: 102vw; left: -35vw}
+  .player-video-poster.is--preview-right {left: 102vw; right: -35vw}
+  .player-video-poster.is--preview-right.is--visible {transform: translateX(-7vw) !important}
+  .player-video-poster.is--preview-left.is--visible {transform: translateX(6vw) !important}
+  .player-video-block.is--target.is--from-list.is--full {z-index: 10 !important; clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%) !important}
+ 
+  .video-spacer .text-dot,
+  .hover-trigger .text-dot{opacity:0;transform:scale(0)}
+  .video-spacer .swiper-center {clip-path: polygon(100% 0, 0 0, 0 100%, 100% 100%)}
+
+  @media (min-width: 992px) {
+    .preview-block:hover * {scale: 1.05}
+    .video-spacer:hover .text-dot,
+    .hover-trigger:hover .text-dot{opacity:1;transform:scale(1)}
+    .video-spacer:hover .swiper-decor-wrapper {top: 0.35vw;left: 0.4vw;right: 0.4vw;bottom: 0.35vw}
+    .video-spacer:hover .swiper-center {clip-path: polygon(85% 15%, 15% 15%, 15% 85%, 85% 85%)}
+    .play-block:hover .char-block{transform: translateY(-100%)}
+    .project-item:hover .project-background{height:100%;bottom:0}
+    .project-item .description-block .text-mono{transform:translateY(100%)}
+    .project-item:hover .description-block .text-mono{transform:translateY(0)}
+    .project-item:hover .list-video.is--top{z-index:1}
+    .project-item .video-decor-wrapper{top:0;bottom:0;left:0;right:0}
+    .project-item:hover .video-decor-wrapper{top:-.3vw;bottom:-.3vw;left:-.3vw;right:-.3vw}
+    .filter-item:hover .count-small{transform:translateY(-100%)}
+    .filter-item.is--active .count-small{left:0;transform:translateY(15%)}
+	}
+  @media (max-width: 767px) {
+  	.player-video-block .player-video {
+    	transition: all ease 0.4s;
+      object-fit: 50% 0%;
+			height: 50vh;
+      min-height: 58vw;
+		}
+
+    .player-video-block.is--full .player-video {
+			object-fit: 50% 50%;
+      height: 100vh;
+    }
+	}

@@ -1,0 +1,27 @@
+/* Work Page - CSS block 2
+   Extracted from the original page source.
+   Edit carefully to keep the original website design unchanged. */
+
+html, body { overscroll-behavior: none }
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility 
+  }
+  body::-webkit-scrollbar, *::-webkit-scrollbar {display: none}
+  * { scrollbar-width: none; -ms-overflow-style: none }
+
+@font-face {
+	font-family: 'EditorialnewItalic';
+	src: url('https://cdn.prod.website-files.com/68f0d57c588577c0f74716f9/69256b58b52a690439a40f04_EditorialNew-UltralightItalic.woff2') format('woff2');
+	font-weight: 200;
+	font-display: swap;
+}
+  
+@font-face {
+	font-family: 'EditorialnewItalicRegular';
+	src: url('https://cdn.prod.website-files.com/68f0d57c588577c0f74716f9/6928442ea7118d68091935e5_EditorialNew-Italic.woff2') format('woff2');
+	font-weight: 400;
+	font-display: swap;
+}

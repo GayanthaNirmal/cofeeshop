@@ -1,0 +1,53 @@
+/*
+==================================================
+Blimp WordPress Fix Layer
+==================================================
+This file is intentionally small. It does not replace the original design CSS.
+It makes the WordPress theme safer when the original animation/preloader JS
+or WordPress head loading order fails.
+*/
+
+html,
+body {
+  min-height: 100%;
+}
+
+/* Prevent browser default spacing from showing while the original CSS is loading. */
+body {
+  margin: 0;
+}
+
+/* If original animation JS fails, never leave the page invisible/white. */
+.js-in,
+[data-barba="container"],
+.site-header,
+.site-footer,
+.main,
+.main-content,
+.grid,
+.grid__item,
+.content,
+.content-single,
+.albums,
+.archive,
+.home {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* If the original preloader freezes, remove it after the page starts. */
+html.blimp-wp-ready .preloader,
+html.blimp-wp-ready [data-component="Preloader"],
+html.blimp-wp-ready .loader,
+html.blimp-wp-ready .loading {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+}

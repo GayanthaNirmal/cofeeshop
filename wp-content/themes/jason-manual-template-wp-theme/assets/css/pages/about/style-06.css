@@ -1,0 +1,66 @@
+/* About Page - CSS block 6
+   Extracted from the original page source.
+   Edit carefully to keep the original website design unchanged. */
+
+.hover-trigger, .list-video-wrapper, .preview-video{transition:transform .6s cubic-bezier(0.75,0,0.25,1)}
+
+.cursor-block_reportage,
+.cursor-text-block,
+.cursor-block_play
+{transition: transform .3s ease-out, opacity .2s ease-out}
+
+.background-video, .background-block {transition: all 1.35s cubic-bezier(.75, 0, 0, 1)}
+.background-video {transition: all .6s cubic-bezier(.75, 0, 0, 1)}
+
+.background-block {clip-path: polygon(50% 0, 50% 0, 50% 100%, 50% 100%)}
+
+.background-block.is--on
+{clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%)}
+
+.no-padding {
+	padding: 0 !important;
+}
+
+.no-padding-top {
+	padding-top: 0 !important;
+}
+
+.no-padding-bottom {
+	padding-bottom: 0 !important;
+}
+
+.opacity-90 {
+    filter: opacity(0.9);
+}
+
+.opacity-80 {
+    filter: opacity(0.8);
+}
+
+.opacity-70 {
+    filter: opacity(0.7);
+}
+
+.opacity-60 {
+    filter: opacity(0.6);
+}
+
+.opacity-50 {
+    filter: opacity(0.5);
+}
+
+.opacity-40 {
+    filter: opacity(0.4);
+}
+
+.opacity-30 {
+    filter: opacity(0.3);
+}
+
+.opacity-20 {
+    filter: opacity(0.2);
+}
+
+.opacity-10 {
+    filter: opacity(0.1);
+}

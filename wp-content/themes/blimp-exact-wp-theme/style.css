@@ -1,0 +1,17 @@
+/*
+Theme Name: Blimp Exact Static Theme
+Theme URI: https://www.blimp.gr/
+Author: Custom WordPress Theme Conversion
+Description: Static WordPress theme converted from the supplied Blimp HTML/CSS/JS pages while preserving the original look as closely as possible.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+Text Domain: blimp-exact-static-theme
+*/
+
+/*
+This root style.css is required by WordPress for theme detection.
+The visible page styling is kept in assets/css/style.css and the original CDN stylesheet loaded inside each template.
+*/

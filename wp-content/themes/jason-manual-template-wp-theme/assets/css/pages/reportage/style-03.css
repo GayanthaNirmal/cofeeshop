@@ -1,0 +1,52 @@
+/* Reportage Page - CSS block 3
+   Extracted from the original page source.
+   Edit carefully to keep the original website design unchanged. */
+
+.text-dot { transition: opacity ease 0.3s, scale ease 0.3s; animation: none }
+
+  [data-loop], [data-dot]:hover .text-dot { animation: fadePulse 0.6s ease-in-out infinite 0.25s }
+
+  @keyframes fadePulse {
+	0%, 30%, 70%, 100% { opacity: 1 }
+	40%, 60% { opacity: 0 }
+  }
+  
+  .is--hidden { display: none !important }
+ 
+/* NAVBAR AND FOOTER */
+
+  .chars-block,
+  .filter-item .filter-text-block, 
+  .option-item .option-text-block, 
+  .creator-link-text { transition: 0.6s all cubic-bezier(0.75, 0, 0.25, 1) }
+
+  .filter-item .count-small{ transition:transform .6s cubic-bezier(0.75,0,0.25,1),left .6s cubic-bezier(0.75,0,0.25,1) }
+
+  .nav-logo-wrapper:hover .chars-block.is--1 { transform: translateY(-105%) }
+  .nav-logo-wrapper:hover .chars-block.is--2 { transform: translateY(105%) }
+  
+  @media (max-width: 768px) {
+  	.nav-link-block .text-dot { display: none }
+  }
+  
+  .nav-link-block .text-dot,
+  .creator-block .text-dot,
+  .mode-block .text-dot,
+  .filter-item .text-dot {opacity: 0; scale: 0}
+  
+  .mode-block.is--active .text-dot,
+  .filter-item.is--active .text-dot { opacity: 1; scale: 1}
+  
+  @media (min-width: 992px) {
+  	.nav-link-block.w--current .text-dot,
+  	.creator-block:hover .text-dot { opacity: 1; scale: 1}
+  	.nav-link-block.w--current { color: #FFEEC8}
+  }
+  .filter-item.is--active .filter-text-block,
+  .option-item.is--active .option-text-block,
+  .creator-link:hover .creator-link-text { transform: translateY(-100%) }
+  .creator-block .creator-inner { pointer-events: none }
+  .creator-block:hover .creator-inner { pointer-events: auto }
+  .creator-link-text.is--relative { bottom: -0.7vw }
+  .creator-link.animate-in .creator-link-text.is--relative { bottom: 0vw }
+  .creator-link.animate-out .creator-link-text.is--relative { bottom: -0.7vw }

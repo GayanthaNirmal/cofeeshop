@@ -1,0 +1,105 @@
+/* Reportage Page - CSS block 4
+   Extracted from the original page source.
+   Edit carefully to keep the original website design unchanged. */
+
+.icons-wrapper {opacity: 0}
+.swiper-slide-active .icons-wrapper {opacity: 1}
+.swiper.reportage-fade .swiper-wrapper .swiper-slide, .icons-wrapper 
+{transition: opacity 0s ease .8s}
+
+@keyframes slide {0% {scale: 1} 50% {scale: 1.05} 100% {scale: 1}}
+.poster-block.is--large .poster-image {animation: slide 0.8s ease-out}
+.poster-block, .poster-image {
+transition: all 1.35s cubic-bezier(0.65, 0, 0, 1) !important
+}
+
+.swiper.reportage-move .swiper-wrapper .swiper-slide {
+transition: transform 1s cubic-bezier(0.75,0,0.25,1),
+filter 1s ease,
+scale 1s ease,
+transform-origin 1s cubic-bezier(0.75,0,0.25,1) !important}
+
+.swiper-slide .text-mono {opacity: 0}
+.is--active-logical .text-mono,
+.is--prev-logical .text-mono,
+.is--next-logical .text-mono
+{transition: transform .8s cubic-bezier(0.75,0,0.25,1); opacity: 1}
+
+.video-hover-inner {transition: transform .3s ease-out, opacity .2s ease-out 0.2s}
+
+.swiper, .swiper-slide {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+}
+
+.swiper-wrapper {-webkit-overflow-scrolling: auto}
+
+.swiper-slide {
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+
+.background-image,
+.poster-image {
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+}
+
+.popup-content p em {font-style: normal}
+
+.swiper.reportage-fade .swiper-wrapper .swiper-slide.is--prev-logical {z-index: -1}
+.swiper.reportage-fade .swiper-wrapper .swiper-slide.is--active-logical {z-index: 100}
+.swiper.reportage-fade .swiper-wrapper .swiper-slide.is--next-logical {pointer-events: none;z-index: 200}
+
+.swiper.reportage-fade .swiper-wrapper .swiper-slide 
+{opacity: 0 !important;pointer-events: none !important}
+
+.swiper.reportage-fade .swiper-wrapper .swiper-slide.is--active-logical, 
+.swiper.reportage-fade .swiper-wrapper .swiper-slide.is--next-logical,
+.swiper.reportage-fade .swiper-wrapper .swiper-slide.is--prev-logical
+{opacity: 1 !important}
+
+.is--prev-logical .reportage-top .text-mono {transform: translateY(-110%) !important}
+.is--next-logical .reportage-top .text-mono {transform: translateY(110%) !important}
+
+.swiper.reportage-move .swiper-wrapper {transition-timing-function: cubic-bezier(0.75,0,0.25,1)}
+
+.swiper.reportage-move .swiper-wrapper .swiper-slide-prev .video-hover-wrapper,
+.swiper.reportage-move .swiper-wrapper .swiper-slide-next .video-hover-wrapper,
+.swiper.reportage-move .swiper-wrapper .swiper-slide-prev .poster-block,
+.swiper.reportage-move .swiper-wrapper .swiper-slide-next .poster-block
+{pointer-events: none !important}
+.swiper.reportage-move .swiper-wrapper .swiper-slide.is--active-logical .video-hover-wrapper,
+.swiper.reportage-move .swiper-wrapper .swiper-slide.is--active-logical .poster-block,
+.poster-image
+{pointer-events: auto !important}
+
+.swiper.reportage-move .swiper-wrapper .swiper-slide
+{transform: translateX(-15.65%)}
+.swiper.reportage-move .swiper-wrapper .swiper-slide.is--prev-logical
+{transform: translateX(-15.65%)}
+.swiper.reportage-move .swiper-wrapper .swiper-slide.is--active-logical
+{transform: translateX(0%)}
+.swiper.reportage-move .swiper-wrapper .swiper-slide.is--next-logical
+{transform: translateX(15.65%)}
+
+.swiper-slide .poster-image
+{scale: 0.75;filter: brightness(0.6)}
+.swiper-slide.is--prev-logical .poster-image
+{transform-origin: center left}
+.swiper-slide.is--active-logical .poster-image
+{scale: 1;filter: brightness(1)}
+ .swiper-slide.is--next-logical .poster-image
+{transform-origin: center right}
+.swiper-slide.is--prev-logical .poster-image:hover,
+.swiper-slide.is--next-logical .poster-image:hover
+{scale: 0.8;filter: brightness(1)}
+.swiper-slide.is--active-logical .poster-image:hover
+{scale: 1;filter: brightness(1)}
+
+.poster-block .video-hover-inner {opacity: 0}
+.is--active-logical .poster-block:hover .video-hover-inner {opacity: 1}
+
+.swiper-transitioning .poster-image {
+  pointer-events: none !important;
+}

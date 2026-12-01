@@ -1,0 +1,7 @@
+/* Contact Page - CSS block 4
+   Extracted from the original page source.
+   Edit carefully to keep the original website design unchanged. */
+
+.background-block {transition: all 1.35s cubic-bezier(.75, 0, 0, 1)}
+.background-block {clip-path: polygon(50% 0, 50% 0, 50% 100%, 50% 100%)}
+.background-block.is--on {clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%)}

@@ -1,0 +1,15 @@
+/* Contact Page - CSS block 1
+   Extracted from the original page source.
+   Edit carefully to keep the original website design unchanged. */
+
+.transition-block {
+    height: 100%;
+  	contain: layout;
+}
+
+html[data-decor-continuing="1"] .decor-numbers.is--left .decor-inner {
+    transform: translateY(var(--decor-left-offset, 0px));
+}
+html[data-decor-continuing="1"] .decor-numbers.is--right .decor-inner {
+    transform: translateY(var(--decor-right-offset, 0px));
+}
